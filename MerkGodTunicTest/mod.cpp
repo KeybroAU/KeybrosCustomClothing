@@ -1,6 +1,6 @@
-name = "MerkGod Jesus Robes";
+name = "MerkGod Jesus Robes & Gear";
 author = "KeybroAU";
-version = "0.3";
-overview = "Cream Jesus robes and blood-stained Jesus robes with a red stole and the Sacred Heart, plus a one-piece robe shirt with a red cape, built from edited winter coat, kameez, and lab coat MLODs.";
-tooltip = "MerkGod Jesus Robes";
+version = "1.1";
+overview = "Clean and blood-stained one-piece Jesus robes, blood-stained Sacred Heart Plate Carrier and Pouches, and the UV-fixed wide-brim MerkGod Sombrero.";
+tooltip = "MerkGod Jesus Robes & Gear";
 action = "https://keybrogaming.com";

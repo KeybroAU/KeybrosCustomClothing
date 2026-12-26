@@ -1,80 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
 <!--
-    Central Economy loot for MerkGodTunicTest.
+    Central Economy loot for MerkGodTunicTest (5 active items).
     Not packed into the PBO. Copy ce/ into the mission and register it in cfgeconomycore.xml.
 -->
 <types>
-    <type name="MerkGod_JesusRobeWinter">
-        <nominal>3</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="clothes" />
-        <usage name="Town" />
-        <usage name="Village" />
-        <value name="Tier2" />
-    </type>
-    <type name="MerkGod_JesusRobeKameez">
-        <nominal>3</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="clothes" />
-        <usage name="Town" />
-        <usage name="Village" />
-        <value name="Tier2" />
-    </type>
-    <type name="MerkGod_JesusRobeLab">
-        <nominal>3</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="clothes" />
-        <usage name="Town" />
-        <usage name="Village" />
-        <usage name="Medic" />
-        <value name="Tier2" />
-    </type>
-    <type name="MerkGod_JesusRobeWinterBlood">
-        <nominal>2</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="clothes" />
-        <usage name="Town" />
-        <usage name="Village" />
-        <value name="Tier2" />
-    </type>
-    <type name="MerkGod_JesusRobeKameezBlood">
-        <nominal>2</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="clothes" />
-        <usage name="Town" />
-        <usage name="Village" />
-        <value name="Tier2" />
-    </type>
     <type name="MerkGod_JesusOnePieceRobe">
         <nominal>3</nominal>
         <lifetime>14400</lifetime>
@@ -101,21 +30,6 @@
         <category name="clothes" />
         <usage name="Town" />
         <usage name="Village" />
-        <value name="Tier2" />
-    </type>
-    <type name="MerkGod_JesusRobeLabBlood">
-        <nominal>2</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="clothes" />
-        <usage name="Town" />
-        <usage name="Village" />
-        <usage name="Medic" />
         <value name="Tier2" />
     </type>
     <type name="MerkGod_PlateCarrierVest_Blood">
@@ -145,5 +59,21 @@
         <usage name="Military" />
         <value name="Tier3" />
         <value name="Tier4" />
+    </type>
+    <type name="MerkGod_SombreroWide">
+        <nominal>4</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>2</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="clothes" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <usage name="Farm" />
+        <value name="Tier2" />
+        <value name="Tier3" />
     </type>
 </types>

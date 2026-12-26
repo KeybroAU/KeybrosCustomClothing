@@ -1,7 +1,7 @@
-// MerkGodTunicTest — three Jesus robe versions from edited vanilla coat MLODs.
-// Separate addon, same split as MerkGodSombrero. Vanilla P:\ files are unchanged.
-// PR 73 t-shirt tunic is a different branch and is not part of this pack.
-// Clean robes stay. Blood-stained robes are separate p3ds and spawn classes.
+// MerkGodTunicTest — active MerkGod clothing test pack:
+// - Clean & blood-stained one-piece Jesus robes
+// - Blood-stained Sacred Heart Plate Carrier & Pouches
+// - UV-fixed wide-brim MerkGod Sombrero
 
 class CfgPatches
 {
@@ -9,16 +9,11 @@ class CfgPatches
 	{
 		units[] =
 		{
-			"MerkGod_JesusRobeWinter",
-			"MerkGod_JesusRobeKameez",
-			"MerkGod_JesusRobeLab",
-			"MerkGod_JesusRobeWinterBlood",
-			"MerkGod_JesusRobeKameezBlood",
-			"MerkGod_JesusRobeLabBlood",
 			"MerkGod_JesusOnePieceRobe",
 			"MerkGod_JesusOnePieceRobeBlood",
 			"MerkGod_PlateCarrierVest_Blood",
-			"MerkGod_PlateCarrierPouches_Blood"
+			"MerkGod_PlateCarrierPouches_Blood",
+			"MerkGod_SombreroWide"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
@@ -29,7 +24,7 @@ class CfgPatches
 			"DZ_Characters_Tops",
 			"DZ_Characters_Vests",
 			"DZ_Gear_Containers",
-			"DZ_Characters_Nasdara_Tops"
+			"DZ_Characters_Headgear"
 		};
 	};
 };
@@ -43,11 +38,11 @@ class CfgMods
 		action = "https://keybrogaming.com";
 		hideName = 0;
 		hidePicture = 1;
-		name = "MerkGod Jesus Robes";
+		name = "MerkGod Jesus Robes & Gear";
 		credits = "KeybroAU / Harri";
 		author = "KeybroAU";
 		authorID = "0";
-		version = "0.1";
+		version = "1.1";
 		extra = 0;
 		type = "mod";
 	};
@@ -56,128 +51,9 @@ class CfgMods
 class CfgVehicles
 {
 	class WinterMilitaryCoat_ColorBase;
-	class KameezShirt_ColorBase;
-	class LabCoat;
 	class PlateCarrierVest;
 	class PlateCarrierPouches;
-
-	class MerkGod_JesusRobeWinter: WinterMilitaryCoat_ColorBase
-	{
-		scope = 2;
-		displayName = "Jesus Robe (Winter Coat)";
-		descriptionShort = "Cream ankle robe cut from the military winter coat. Red stole over the cream robe, Sacred Heart on the chest.";
-		model = "MerkGodTunicTest\data\robe_winter_g.p3d";
-		weight = 800;
-		heatIsolation = 0.7;
-		hiddenSelectionsTextures[] =
-		{
-			"MerkGodTunicTest\data\robe_winter_co.paa",
-			"MerkGodTunicTest\data\robe_winter_co.paa",
-			"MerkGodTunicTest\data\robe_winter_co.paa"
-		};
-		class ClothingTypes
-		{
-			male = "MerkGodTunicTest\data\robe_winter_m.p3d";
-			female = "MerkGodTunicTest\data\robe_winter_f.p3d";
-		};
-	};
-
-	class MerkGod_JesusRobeKameez: KameezShirt_ColorBase
-	{
-		scope = 2;
-		displayName = "Jesus Robe (Kameez)";
-		descriptionShort = "Cream ankle robe cut from the kameez. Red stole over the cream robe, Sacred Heart on the chest.";
-		model = "MerkGodTunicTest\data\robe_kameez_g.p3d";
-		hiddenSelectionsTextures[] =
-		{
-			"MerkGodTunicTest\data\robe_kameez_co.paa",
-			"MerkGodTunicTest\data\robe_kameez_co.paa",
-			"MerkGodTunicTest\data\robe_kameez_co.paa"
-		};
-		class ClothingTypes
-		{
-			male = "MerkGodTunicTest\data\robe_kameez_m.p3d";
-			female = "MerkGodTunicTest\data\robe_kameez_f.p3d";
-		};
-	};
-
-	class MerkGod_JesusRobeLab: LabCoat
-	{
-		scope = 2;
-		displayName = "Jesus Robe (Lab Coat)";
-		descriptionShort = "Cream ankle robe cut from the lab coat. Red stole over the cream robe, Sacred Heart on the chest.";
-		model = "MerkGodTunicTest\data\robe_lab_g.p3d";
-		hiddenSelectionsTextures[] =
-		{
-			"MerkGodTunicTest\data\robe_lab_co.paa",
-			"MerkGodTunicTest\data\robe_lab_co.paa",
-			"MerkGodTunicTest\data\robe_lab_co.paa"
-		};
-		class ClothingTypes
-		{
-			male = "MerkGodTunicTest\data\robe_lab_m.p3d";
-			female = "MerkGodTunicTest\data\robe_lab_f.p3d";
-		};
-	};
-
-	class MerkGod_JesusRobeWinterBlood: WinterMilitaryCoat_ColorBase
-	{
-		scope = 2;
-		displayName = "Jesus Robe (Winter Coat, Blood)";
-		descriptionShort = "Blood-stained cream ankle robe cut from the military winter coat. Red stole, Sacred Heart, and the Jesus tunic blood stains.";
-		model = "MerkGodTunicTest\data\robe_winter_blood_g.p3d";
-		weight = 800;
-		heatIsolation = 0.7;
-		hiddenSelectionsTextures[] =
-		{
-			"MerkGodTunicTest\data\robe_winter_blood_co.paa",
-			"MerkGodTunicTest\data\robe_winter_blood_co.paa",
-			"MerkGodTunicTest\data\robe_winter_blood_co.paa"
-		};
-		class ClothingTypes
-		{
-			male = "MerkGodTunicTest\data\robe_winter_blood_m.p3d";
-			female = "MerkGodTunicTest\data\robe_winter_blood_f.p3d";
-		};
-	};
-
-	class MerkGod_JesusRobeKameezBlood: KameezShirt_ColorBase
-	{
-		scope = 2;
-		displayName = "Jesus Robe (Kameez, Blood)";
-		descriptionShort = "Blood-stained cream ankle robe cut from the kameez. Red stole, Sacred Heart, and the Jesus tunic blood stains.";
-		model = "MerkGodTunicTest\data\robe_kameez_blood_g.p3d";
-		hiddenSelectionsTextures[] =
-		{
-			"MerkGodTunicTest\data\robe_kameez_blood_co.paa",
-			"MerkGodTunicTest\data\robe_kameez_blood_co.paa",
-			"MerkGodTunicTest\data\robe_kameez_blood_co.paa"
-		};
-		class ClothingTypes
-		{
-			male = "MerkGodTunicTest\data\robe_kameez_blood_m.p3d";
-			female = "MerkGodTunicTest\data\robe_kameez_blood_f.p3d";
-		};
-	};
-
-	class MerkGod_JesusRobeLabBlood: LabCoat
-	{
-		scope = 2;
-		displayName = "Jesus Robe (Lab Coat, Blood)";
-		descriptionShort = "Blood-stained cream ankle robe cut from the lab coat. Red stole, Sacred Heart, and the Jesus tunic blood stains.";
-		model = "MerkGodTunicTest\data\robe_lab_blood_g.p3d";
-		hiddenSelectionsTextures[] =
-		{
-			"MerkGodTunicTest\data\robe_lab_blood_co.paa",
-			"MerkGodTunicTest\data\robe_lab_blood_co.paa",
-			"MerkGodTunicTest\data\robe_lab_blood_co.paa"
-		};
-		class ClothingTypes
-		{
-			male = "MerkGodTunicTest\data\robe_lab_blood_m.p3d";
-			female = "MerkGodTunicTest\data\robe_lab_blood_f.p3d";
-		};
-	};
+	class CowboyHat_ColorBase;
 
 	class MerkGod_JesusOnePieceRobe: WinterMilitaryCoat_ColorBase
 	{
@@ -254,6 +130,25 @@ class CfgVehicles
 			"MerkGodTunicTest\data\platecarrier_blood_co.paa",
 			"MerkGodTunicTest\data\platecarrier_blood_co.paa",
 			"MerkGodTunicTest\data\platecarrier_blood_co.paa"
+		};
+	};
+
+	class MerkGod_SombreroWide: CowboyHat_ColorBase
+	{
+		scope = 2;
+		displayName = "MerkGod Wide Sombrero";
+		descriptionShort = "Black embroidered sombrero with a wider brim than the vanilla cowboy hat.";
+		model = "MerkGodTunicTest\data\Sombrero_g.p3d";
+		hiddenSelectionsTextures[] =
+		{
+			"MerkGodTunicTest\data\sombrero_merkgod_co.paa",
+			"MerkGodTunicTest\data\sombrero_merkgod_co.paa",
+			"MerkGodTunicTest\data\sombrero_merkgod_co.paa"
+		};
+		class ClothingTypes
+		{
+			male = "MerkGodTunicTest\data\Sombrero.p3d";
+			female = "MerkGodTunicTest\data\Sombrero.p3d";
 		};
 	};
 };

@@ -1,48 +1,29 @@
 # MerkGodTunicTest
 
-Three cream Jesus robes with a red stole hanging down the front on both sides, and the Sacred Heart on the chest between the stole panels. Each one starts from a vanilla coat MLOD copied off P:\ and edited. Vanilla files were not overwritten.
+Active MerkGod clothing test pack (Steam Workshop item `3861587819`), covering five finished items with vanilla-only DayZ dependencies:
 
-`MerkGod_JesusOnePieceRobe` is a separate one-piece top. It starts from the ankle-length winter robe mesh. The cream shirt keeps the Sacred Heart. A red cape sits on the shoulders and falls long at the back and sides. The front is open from the belt down so the kilt and legs can show. The three coat robes are unchanged.
+- **`MerkGod_JesusOnePieceRobe`** — clean cream robe shirt with the Sacred Heart and a long red cape over the shoulders, open at the front from the belt down so a kilt and legs can show.
+- **`MerkGod_JesusOnePieceRobeBlood`** — blood-stained duplicate of the finished one-piece robe.
+- **`MerkGod_PlateCarrierVest_Blood`** — blood-stained white woven Sacred Heart Plate Carrier reskin (front chest + horizontally mirrored rear plate).
+- **`MerkGod_PlateCarrierPouches_Blood`** — matching blood-stained white woven Plate Carrier Pouches reskin.
+- **`MerkGod_SombreroWide`** — wide-brim embroidered MerkGod sombrero with the UV-fixed top brim layout (`Sombrero.p3d` / `Sombrero_g.p3d`).
 
-Blood-stained versions are separate p3ds and spawn classes, including `MerkGod_JesusOnePieceRobeBlood`. The clean robes stay.
-
-This pack is separate from MerkGod. It is not the t-shirt reskin on PR 73.
-
-## Classes
+## Active Classes
 
 | Spawn class | Parent | Ground | Male | Female | Texture |
 |---|---|---|---|---|---|
-| `MerkGod_JesusRobeWinter` | `WinterMilitaryCoat_ColorBase` | `MerkGodTunicTest\data\robe_winter_g.p3d` | `MerkGodTunicTest\data\robe_winter_m.p3d` | `MerkGodTunicTest\data\robe_winter_f.p3d` | `MerkGodTunicTest\data\robe_winter_co.paa` |
-| `MerkGod_JesusRobeKameez` | `KameezShirt_ColorBase` | `MerkGodTunicTest\data\robe_kameez_g.p3d` | `MerkGodTunicTest\data\robe_kameez_m.p3d` | `MerkGodTunicTest\data\robe_kameez_f.p3d` | `MerkGodTunicTest\data\robe_kameez_co.paa` |
-| `MerkGod_JesusRobeLab` | `LabCoat` | `MerkGodTunicTest\data\robe_lab_g.p3d` | `MerkGodTunicTest\data\robe_lab_m.p3d` | `MerkGodTunicTest\data\robe_lab_f.p3d` | `MerkGodTunicTest\data\robe_lab_co.paa` |
-| `MerkGod_JesusRobeWinterBlood` | `WinterMilitaryCoat_ColorBase` | `MerkGodTunicTest\data\robe_winter_blood_g.p3d` | `MerkGodTunicTest\data\robe_winter_blood_m.p3d` | `MerkGodTunicTest\data\robe_winter_blood_f.p3d` | `MerkGodTunicTest\data\robe_winter_blood_co.paa` |
-| `MerkGod_JesusRobeKameezBlood` | `KameezShirt_ColorBase` | `MerkGodTunicTest\data\robe_kameez_blood_g.p3d` | `MerkGodTunicTest\data\robe_kameez_blood_m.p3d` | `MerkGodTunicTest\data\robe_kameez_blood_f.p3d` | `MerkGodTunicTest\data\robe_kameez_blood_co.paa` |
-| `MerkGod_JesusRobeLabBlood` | `LabCoat` | `MerkGodTunicTest\data\robe_lab_blood_g.p3d` | `MerkGodTunicTest\data\robe_lab_blood_m.p3d` | `MerkGodTunicTest\data\robe_lab_blood_f.p3d` | `MerkGodTunicTest\data\robe_lab_blood_co.paa` |
 | `MerkGod_JesusOnePieceRobe` | `WinterMilitaryCoat_ColorBase` | `MerkGodTunicTest\data\robe_onepiece_g.p3d` | `MerkGodTunicTest\data\robe_onepiece_m.p3d` | `MerkGodTunicTest\data\robe_onepiece_f.p3d` | `MerkGodTunicTest\data\robe_onepiece_co.paa` |
 | `MerkGod_JesusOnePieceRobeBlood` | `WinterMilitaryCoat_ColorBase` | `MerkGodTunicTest\data\robe_onepiece_blood_g.p3d` | `MerkGodTunicTest\data\robe_onepiece_blood_m.p3d` | `MerkGodTunicTest\data\robe_onepiece_blood_f.p3d` | `MerkGodTunicTest\data\robe_onepiece_blood_co.paa` |
 | `MerkGod_PlateCarrierVest_Blood` | `PlateCarrierVest` | vanilla `\DZ\characters\vests\plate_carrier_g.p3d` | vanilla `\DZ\characters\vests\plate_carrier_m.p3d` | vanilla `\DZ\characters\vests\plate_carrier_f.p3d` | `MerkGodTunicTest\data\platecarrier_blood_co.paa` |
 | `MerkGod_PlateCarrierPouches_Blood` | `PlateCarrierPouches` | vanilla `\dz\characters\vests\plate_carrier_pouches_g.p3d` | — | — | `MerkGodTunicTest\data\platecarrier_blood_co.paa` |
+| `MerkGod_SombreroWide` | `CowboyHat_ColorBase` | `MerkGodTunicTest\data\Sombrero_g.p3d` | `MerkGodTunicTest\data\Sombrero.p3d` | `MerkGodTunicTest\data\Sombrero.p3d` | `MerkGodTunicTest\data\sombrero_merkgod_co.paa` |
 
-`MerkGod_PlateCarrierVest_Blood` and `MerkGod_PlateCarrierPouches_Blood` are vanilla reskins sharing `MerkGodTunicTest\data\platecarrier_blood_co.paa` (blood-stained white woven fabric matching the Jesus robe, Sacred Heart centered on the front chest above the pouch line and horizontally mirrored on the rear plate). Previews are in `previews/plate-carrier/`.
-
-Kameez needs the Takistan / Nasdara tops addon (`DZ_Characters_Nasdara_Tops`).
-
-## Mesh
-
-Worn male and female hems were stretched from the vanilla coat hem to Y=0.08, near the ankle. Sleeves were widened. Vertices that moved down are weighted to the bones at their new height: thighs stay on the up-leg bones, and the shin and ankle hem use the leg and foot bones. Ground models are unchanged.
-
-The red stole is painted on the coat texture. The front torso already carries the hanging panels, and male and female share that UV, so no extra stole mesh was added.
-
-Blood stains come from the Jesus tunic art and are painted on separate skins. Blood p3ds are copies of the clean robe meshes with the robe texture path rewritten. Kameez underwear and personality textures stay.
-
-Ground models stay the folded vanilla copies, reskinned. Debinarizing ODOL to MLOD leaves an empty Geometry LOD on the worn coats, same as the source export.
+No third-party addon dependencies are required (`DZ_Data`, `DZ_Characters`, `DZ_Characters_Tops`, `DZ_Characters_Vests`, `DZ_Gear_Containers`, `DZ_Characters_Headgear` only).
 
 ## Pack
 
-Pack the `.paa` files. Do not pack the PNG sources.
-
-Load `@MerkGodTunicTest`. Spawn the classes above. Wear-test male and female: ankle hem, sleeve width, clipping, Sacred Heart placement, the red stole on the front, and the blood stains on the blood classes. For the one-piece robe, check the open front over the kilt, the long cape at the back and sides, and male and female wear.
+Pack only the active `.p3d` and `.paa` files listed above (do not pack PNG sources or legacy coat drafts).
 
 ## Central Economy
 
-`ce/types.xml` is mission-side only.
+`ce/types.xml` is mission-side only and contains only the 5 active spawn classes above.
