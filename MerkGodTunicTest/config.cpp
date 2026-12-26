@@ -16,7 +16,9 @@ class CfgPatches
 			"MerkGod_JesusRobeKameezBlood",
 			"MerkGod_JesusRobeLabBlood",
 			"MerkGod_JesusOnePieceRobe",
-			"MerkGod_JesusOnePieceRobeBlood"
+			"MerkGod_JesusOnePieceRobeBlood",
+			"MerkGod_PlateCarrierVest_Blood",
+			"MerkGod_PlateCarrierPouches_Blood"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
@@ -25,6 +27,8 @@ class CfgPatches
 			"DZ_Data",
 			"DZ_Characters",
 			"DZ_Characters_Tops",
+			"DZ_Characters_Vests",
+			"DZ_Gear_Containers",
 			"DZ_Characters_Nasdara_Tops"
 		};
 	};
@@ -54,6 +58,8 @@ class CfgVehicles
 	class WinterMilitaryCoat_ColorBase;
 	class KameezShirt_ColorBase;
 	class LabCoat;
+	class PlateCarrierVest;
+	class PlateCarrierPouches;
 
 	class MerkGod_JesusRobeWinter: WinterMilitaryCoat_ColorBase
 	{
@@ -212,6 +218,42 @@ class CfgVehicles
 		{
 			male = "MerkGodTunicTest\data\robe_onepiece_blood_m.p3d";
 			female = "MerkGodTunicTest\data\robe_onepiece_blood_f.p3d";
+		};
+	};
+
+	class MerkGod_PlateCarrierVest_Blood: PlateCarrierVest
+	{
+		scope = 2;
+		displayName = "Sacred Heart Plate Carrier (Blood)";
+		descriptionShort = "Blood-stained white woven fabric plate carrier with the Sacred Heart on the chest and mirrored on the rear.";
+		hiddenSelections[] =
+		{
+			"camoGround",
+			"camoMale",
+			"camoFemale"
+		};
+		hiddenSelectionsTextures[] =
+		{
+			"MerkGodTunicTest\data\platecarrier_blood_co.paa",
+			"MerkGodTunicTest\data\platecarrier_blood_co.paa",
+			"MerkGodTunicTest\data\platecarrier_blood_co.paa"
+		};
+	};
+
+	class MerkGod_PlateCarrierPouches_Blood: PlateCarrierPouches
+	{
+		scope = 2;
+		displayName = "Sacred Heart Plate Carrier Pouches (Blood)";
+		descriptionShort = "Blood-stained white woven fabric pouches matching the Sacred Heart Plate Carrier.";
+		hiddenSelections[] =
+		{
+			"camoGround"
+		};
+		hiddenSelectionsTextures[] =
+		{
+			"MerkGodTunicTest\data\platecarrier_blood_co.paa",
+			"MerkGodTunicTest\data\platecarrier_blood_co.paa",
+			"MerkGodTunicTest\data\platecarrier_blood_co.paa"
 		};
 	};
 };

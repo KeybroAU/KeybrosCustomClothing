@@ -20,6 +20,10 @@ This pack is separate from MerkGod. It is not the t-shirt reskin on PR 73.
 | `MerkGod_JesusRobeLabBlood` | `LabCoat` | `MerkGodTunicTest\data\robe_lab_blood_g.p3d` | `MerkGodTunicTest\data\robe_lab_blood_m.p3d` | `MerkGodTunicTest\data\robe_lab_blood_f.p3d` | `MerkGodTunicTest\data\robe_lab_blood_co.paa` |
 | `MerkGod_JesusOnePieceRobe` | `WinterMilitaryCoat_ColorBase` | `MerkGodTunicTest\data\robe_onepiece_g.p3d` | `MerkGodTunicTest\data\robe_onepiece_m.p3d` | `MerkGodTunicTest\data\robe_onepiece_f.p3d` | `MerkGodTunicTest\data\robe_onepiece_co.paa` |
 | `MerkGod_JesusOnePieceRobeBlood` | `WinterMilitaryCoat_ColorBase` | `MerkGodTunicTest\data\robe_onepiece_blood_g.p3d` | `MerkGodTunicTest\data\robe_onepiece_blood_m.p3d` | `MerkGodTunicTest\data\robe_onepiece_blood_f.p3d` | `MerkGodTunicTest\data\robe_onepiece_blood_co.paa` |
+| `MerkGod_PlateCarrierVest_Blood` | `PlateCarrierVest` | vanilla `\DZ\characters\vests\plate_carrier_g.p3d` | vanilla `\DZ\characters\vests\plate_carrier_m.p3d` | vanilla `\DZ\characters\vests\plate_carrier_f.p3d` | `MerkGodTunicTest\data\platecarrier_blood_co.paa` |
+| `MerkGod_PlateCarrierPouches_Blood` | `PlateCarrierPouches` | vanilla `\dz\characters\vests\plate_carrier_pouches_g.p3d` | — | — | `MerkGodTunicTest\data\platecarrier_blood_co.paa` |
+
+`MerkGod_PlateCarrierVest_Blood` and `MerkGod_PlateCarrierPouches_Blood` are vanilla reskins sharing `MerkGodTunicTest\data\platecarrier_blood_co.paa` (blood-stained white woven fabric matching the Jesus robe, Sacred Heart centered on the front chest above the pouch line and horizontally mirrored on the rear plate). Previews are in `previews/plate-carrier/`.
 
 Kameez needs the Takistan / Nasdara tops addon (`DZ_Characters_Nasdara_Tops`).
 
