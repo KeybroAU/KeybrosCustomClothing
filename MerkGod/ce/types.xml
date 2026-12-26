@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!--
+    Central Economy loot for MerkGod (5 clothing classes).
+    Matches every scope=2 class in MerkGod/config.cpp.
+
+    Economy style (Keybros clothing pack pattern — same shape as
+    KeybrosKiwiCamo tees/hoodies, civilian usages instead of Military):
+      Tees:          nominal 5–8, lifetime 14400, min ~half, Town/Village/School, Tier1–3
+      Special tunic: slightly rarer than plain Zen tees
+      Skirt/kilt:    nominal 5, Town/Village, Tier2–3
+    Branded-pack rates stay far below vanilla TShirt flood (~40).
+
+    This file is NOT packed into the PBO. Copy ce/ into the mission, e.g.
+    mpmissions\dayzOffline.chernarusplus\merkgod_ce\
+    and add inside <economycore> in cfgeconomycore.xml:
+
+    <ce folder="merkgod_ce">
+        <file name="types.xml" type="types" />
+    </ce>
+
+    Harri: tune nominal/min/lifetime/usages per item if needed.
+-->
+<types>
+    <!-- Tee — Tshirt_ColorBase / blood tunic -->
+    <type name="Tshirt_TunicBlood">
+        <nominal>7</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="clothes" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <usage name="School" />
+        <value name="Tier1" />
+        <value name="Tier2" />
+        <value name="Tier3" />
+    </type>
+
+    <!-- Tee — Sacred Heart blood tunic (rarer variant) -->
+    <type name="Tshirt_TunicBloodheart">
+        <nominal>5</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>2</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="clothes" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <usage name="School" />
+        <value name="Tier2" />
+        <value name="Tier3" />
+    </type>
+
+    <!-- Tee — Zen black (Desktop basename; also exists in KeybrosKiwiClothing) -->
+    <type name="Tshirt_black_ZEN">
+        <nominal>8</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>4</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="clothes" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <usage name="School" />
+        <value name="Tier1" />
+        <value name="Tier2" />
+        <value name="Tier3" />
+    </type>
+
+    <!-- Tee — Zenarchist black -->
+    <type name="Tshirt_ZenBlack">
+        <nominal>8</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>4</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="clothes" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <usage name="School" />
+        <value name="Tier1" />
+        <value name="Tier2" />
+        <value name="Tier3" />
+    </type>
+
+    <!-- Skirt — Skirt_ColorBase / custom Skirt_Kilt.p3d + Kilt_Texture.paa -->
+    <type name="Skirt_Kilt">
+        <nominal>5</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>2</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="clothes" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <value name="Tier2" />
+        <value name="Tier3" />
+    </type>
+</types>
