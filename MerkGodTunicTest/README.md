@@ -4,9 +4,7 @@ Three cream Jesus robes with a red stole hanging down the front on both sides, a
 
 `MerkGod_JesusOnePieceRobe` is a separate one-piece top. It starts from the ankle-length winter robe mesh. The cream shirt keeps the Sacred Heart. A red cape sits on the shoulders and falls long at the back and sides. The front is open from the belt down so the kilt and legs can show. The three coat robes are unchanged.
 
-**The one-piece Jesus robe is unfinished.** Male and female meshes are not accepted. It has not been packed, signed, or published. Do not treat `MerkGod_JesusOnePieceRobe` as a finished garment.
-
-Blood-stained versions are separate p3ds and spawn classes. The clean robes stay.
+Blood-stained versions are separate p3ds and spawn classes, including `MerkGod_JesusOnePieceRobeBlood`. The clean robes stay.
 
 This pack is separate from MerkGod. It is not the t-shirt reskin on PR 73.
 
@@ -21,6 +19,7 @@ This pack is separate from MerkGod. It is not the t-shirt reskin on PR 73.
 | `MerkGod_JesusRobeKameezBlood` | `KameezShirt_ColorBase` | `MerkGodTunicTest\data\robe_kameez_blood_g.p3d` | `MerkGodTunicTest\data\robe_kameez_blood_m.p3d` | `MerkGodTunicTest\data\robe_kameez_blood_f.p3d` | `MerkGodTunicTest\data\robe_kameez_blood_co.paa` |
 | `MerkGod_JesusRobeLabBlood` | `LabCoat` | `MerkGodTunicTest\data\robe_lab_blood_g.p3d` | `MerkGodTunicTest\data\robe_lab_blood_m.p3d` | `MerkGodTunicTest\data\robe_lab_blood_f.p3d` | `MerkGodTunicTest\data\robe_lab_blood_co.paa` |
 | `MerkGod_JesusOnePieceRobe` | `WinterMilitaryCoat_ColorBase` | `MerkGodTunicTest\data\robe_onepiece_g.p3d` | `MerkGodTunicTest\data\robe_onepiece_m.p3d` | `MerkGodTunicTest\data\robe_onepiece_f.p3d` | `MerkGodTunicTest\data\robe_onepiece_co.paa` |
+| `MerkGod_JesusOnePieceRobeBlood` | `WinterMilitaryCoat_ColorBase` | `MerkGodTunicTest\data\robe_onepiece_blood_g.p3d` | `MerkGodTunicTest\data\robe_onepiece_blood_m.p3d` | `MerkGodTunicTest\data\robe_onepiece_blood_f.p3d` | `MerkGodTunicTest\data\robe_onepiece_blood_co.paa` |
 
 Kameez needs the Takistan / Nasdara tops addon (`DZ_Characters_Nasdara_Tops`).
 
