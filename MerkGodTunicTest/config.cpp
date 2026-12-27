@@ -1,7 +1,9 @@
-// MerkGodTunicTest — active MerkGod clothing test pack:
+// MerkGodTunicTest — active MerkGod clothing test pack (9 items):
 // - Clean & blood-stained one-piece Jesus robes
 // - Blood-stained Sacred Heart Plate Carrier & Pouches
-// - UV-fixed wide-brim MerkGod Sombrero
+// - UV-fixed wide-brim MerkGod Sombreros (Black Charro & Golden Straw Mexican)
+// - Highland Tartan Kilt v2
+// - Distressed Leather Boots & Weathered Leather Jesus Sandals
 
 class CfgPatches
 {
@@ -15,7 +17,9 @@ class CfgPatches
 			"MerkGod_PlateCarrierPouches_Blood",
 			"MerkGod_SombreroWide",
 			"MerkGod_SombreroWide_Mexican",
-			"MerkGod_Kilt"
+			"MerkGod_Kilt",
+			"MerkGod_Boots",
+			"MerkGod_Sandals"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
@@ -25,6 +29,7 @@ class CfgPatches
 			"DZ_Characters",
 			"DZ_Characters_Tops",
 			"DZ_Characters_Pants",
+			"DZ_Characters_Shoes",
 			"DZ_Characters_Vests",
 			"DZ_Gear_Containers",
 			"DZ_Characters_Headgear"
@@ -58,6 +63,8 @@ class CfgVehicles
 	class PlateCarrierPouches;
 	class CowboyHat_ColorBase;
 	class Skirt_ColorBase;
+	class MilitaryBoots_ColorBase;
+	class Sneakers_ColorBase;
 
 	class MerkGod_JesusOnePieceRobe: WinterMilitaryCoat_ColorBase
 	{
@@ -403,6 +410,186 @@ class CfgVehicles
 		{
 			male = "MerkGodTunicTest\data\Skirt_Kilt_M.p3d";
 			female = "MerkGodTunicTest\data\Skirt_Kilt_F.p3d";
+		};
+	};
+
+	class MerkGod_Boots: MilitaryBoots_ColorBase
+	{
+		scope = 2;
+		displayName = "MerkGod Distressed Leather Boots";
+		descriptionShort = "Tall distressed brown leather boots with worn laces and thick soles. Rugged footwear built to pair with the MerkGod Highland kilt and robe.";
+		model = "MerkGodTunicTest\data\jesus_boots_g.p3d";
+		inventorySlot[] =
+		{
+			"Feet"
+		};
+		itemSize[] = {4, 4};
+		weight = 1100;
+		heatIsolation = 0.7;
+		hiddenSelections[] =
+		{
+			"camoGround",
+			"camoMale",
+			"camoFemale"
+		};
+		hiddenSelectionsTextures[] =
+		{
+			"MerkGodTunicTest\data\jesus_boots_co.paa",
+			"MerkGodTunicTest\data\jesus_boots_co.paa",
+			"MerkGodTunicTest\data\jesus_boots_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"MerkGodTunicTest\data\jesus_boots.rvmat",
+			"MerkGodTunicTest\data\jesus_boots.rvmat",
+			"MerkGodTunicTest\data\jesus_boots.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 180;
+					healthLevels[] =
+					{
+						{
+							1.0,
+							{
+								"MerkGodTunicTest\data\jesus_boots.rvmat"
+							}
+						},
+						{
+							0.7,
+							{
+								"MerkGodTunicTest\data\jesus_boots.rvmat"
+							}
+						},
+						{
+							0.5,
+							{
+								"MerkGodTunicTest\data\jesus_boots_damage.rvmat"
+							}
+						},
+						{
+							0.3,
+							{
+								"MerkGodTunicTest\data\jesus_boots_damage.rvmat"
+							}
+						},
+						{
+							0.0,
+							{
+								"MerkGodTunicTest\data\jesus_boots_destruct.rvmat"
+							}
+						}
+					};
+				};
+			};
+			class GlobalArmor
+			{
+				class Melee
+				{
+					class Health { damage = 0.75; };
+					class Blood { damage = 0.6; };
+					class Shock { damage = 0.75; };
+				};
+				class Infected
+				{
+					class Health { damage = 0.75; };
+					class Blood { damage = 0.6; };
+					class Shock { damage = 0.75; };
+				};
+			};
+		};
+		class ClothingTypes
+		{
+			male = "MerkGodTunicTest\data\jesus_boots_m.p3d";
+			female = "MerkGodTunicTest\data\jesus_boots_f.p3d";
+		};
+	};
+
+	class MerkGod_Sandals: Sneakers_ColorBase
+	{
+		scope = 2;
+		displayName = "MerkGod Leather Sandals";
+		descriptionShort = "Weathered leather Jesus sandals with hand-stitched straps and bare-foot styling.";
+		model = "MerkGodTunicTest\data\jesus_sandals_g.p3d";
+		inventorySlot[] =
+		{
+			"Feet"
+		};
+		itemSize[] = {3, 2};
+		weight = 350;
+		heatIsolation = 0.15;
+		hiddenSelections[] =
+		{
+			"camoGround",
+			"camoMale",
+			"camoFemale",
+			"personality"
+		};
+		hiddenSelectionsTextures[] =
+		{
+			"MerkGodTunicTest\data\jesus_sandals_co.paa",
+			"MerkGodTunicTest\data\jesus_sandals_co.paa",
+			"MerkGodTunicTest\data\jesus_sandals_co.paa",
+			""
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"MerkGodTunicTest\data\jesus_sandals.rvmat",
+			"MerkGodTunicTest\data\jesus_sandals.rvmat",
+			"MerkGodTunicTest\data\jesus_sandals.rvmat",
+			""
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 80;
+					healthLevels[] =
+					{
+						{
+							1.0,
+							{
+								"MerkGodTunicTest\data\jesus_sandals.rvmat"
+							}
+						},
+						{
+							0.7,
+							{
+								"MerkGodTunicTest\data\jesus_sandals.rvmat"
+							}
+						},
+						{
+							0.5,
+							{
+								"MerkGodTunicTest\data\jesus_sandals_damage.rvmat"
+							}
+						},
+						{
+							0.3,
+							{
+								"MerkGodTunicTest\data\jesus_sandals_damage.rvmat"
+							}
+						},
+						{
+							0.0,
+							{
+								"MerkGodTunicTest\data\jesus_sandals_destruct.rvmat"
+							}
+						}
+					};
+				};
+			};
+		};
+		class ClothingTypes
+		{
+			male = "MerkGodTunicTest\data\jesus_sandals_m.p3d";
+			female = "MerkGodTunicTest\data\jesus_sandals_f.p3d";
 		};
 	};
 };
