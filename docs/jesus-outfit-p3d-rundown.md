@@ -2,8 +2,8 @@
 
 Practical path for Harri’s stack: **Object Builder 2.3 (DayZ)**, **ImageToPAA / TexView2**, **AddonBuilder** (or PboProject), pack layout like **KeybrosKiwiClothing**.
 
-Layer PNGs: `media/clothing-layers/jesus-outfit/layers/`  
-Refs / LAYER-NOTES: `media/clothing-layers/jesus-outfit/refs/`
+Layer PNGs: `media/kiwiana-clothing/jesus-outfit/layers/`  
+Split notes: `internal/jesus-outfit-clothing-split.md`
 
 ---
 
@@ -12,7 +12,7 @@ Refs / LAYER-NOTES: `media/clothing-layers/jesus-outfit/refs/`
 | Approach | When | Effort |
 |----------|------|--------|
 | **A — Reskin vanilla** | Shape already exists (tee ≈ tunic, hoodie ≈ robe volume, pants ≈ kilt silhouette, beanie/hat ≈ rough headgear) | Config + `_co.paa` only — what KeybrosKiwiClothing does today |
-| **B — Custom / edited p3d** | Unique silhouettes: **sporran**, full **robe/cape**, true **kilt** pleats | Clone closest vanilla MLOD → edit in Object Builder → new model path in config |
+| **B — Custom / edited p3d** | Unique silhouettes: **sombrero**, **sporran**, full **robe/cape**, true **kilt** pleats | Clone closest vanilla MLOD → edit in Object Builder → new model path in config |
 
 **Suggested mapping for this outfit**
 
@@ -23,6 +23,7 @@ Refs / LAYER-NOTES: `media/clothing-layers/jesus-outfit/refs/`
 | Kilt | `Pants` / cargo pants MLOD | Retopo/shorten legs; plaid on thigh islands |
 | Belt | Part of pants/tee waist, or small attachment | Buckle can be a separate selection |
 | Sporran | New small p3d **or** vest/attachment proxy | Hang from belt memory point |
+| Sombrero | `CowboyHat` / wide brim headgear MLOD | Own headgear slot |
 | Sunglasses | `SportGlasses` / eyewear MLOD | Optional; thin geo |
 
 ---
@@ -37,7 +38,7 @@ Refs / LAYER-NOTES: `media/clothing-layers/jesus-outfit/refs/`
    - Optional later: `_nohq` (normals), `_smdi` (spec/metal/gloss), matching `.rvmat`
 5. Drop PAAs into the mod data folder, e.g.  
    `P:\KeybrosKiwiClothing\data\`  
-   Example names: `tunic_jesus_co.paa`, `robe_jesus_co.paa`, `kilt_jesus_co.paa`, `sporran_jesus_co.paa`, `belt_jesus_co.paa`
+   Example names: `tunic_jesus_co.paa`, `robe_jesus_co.paa`, `kilt_jesus_co.paa`, `sombrero_jesus_co.paa`, `sporran_jesus_co.paa`, `belt_jesus_co.paa`
 
 **KeybrosKiwiClothing convention:** texture paths in config are  
 `KeybrosKiwiClothing\data\<file>.paa` — prefix must match `$PBOPREFIX$`.
@@ -129,8 +130,9 @@ class Tunic_Jesus: Tshirt_ColorBase
 1. **Tunic reskin** on vanilla tee + Sacred Heart on chest UV (fast win).  
 2. **Kilt** as pants reskin or short pants edit + plaid UV.  
 3. **Belt** painted into waist UV or tiny add-on mesh.  
-4. **Robe** as hoodie/coat edit or layered second top (slot conflicts — plan inventory slots).  
-5. **Sporran** as attachment or baked into kilt front.  
-6. **Sunglasses** last (optional eyewear class).
+4. **Sombrero** from cowboy/wide hat MLOD + embroidery `_co`.  
+5. **Robe** as hoodie/coat edit or layered second top (slot conflicts — plan inventory slots).  
+6. **Sporran** as attachment or baked into kilt front.  
+7. **Sunglasses** last (optional eyewear class).
 
 Ship pieces as separate classes so players can mix items; don’t force one mega-outfit p3d unless you want a single costume item.
