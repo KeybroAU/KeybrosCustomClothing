@@ -14,7 +14,8 @@ class CfgPatches
 			"MerkGod_PlateCarrierVest_Blood",
 			"MerkGod_PlateCarrierPouches_Blood",
 			"MerkGod_SombreroWide",
-			"MerkGod_SombreroWide_Mexican"
+			"MerkGod_SombreroWide_Mexican",
+			"MerkGod_Kilt"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
@@ -23,6 +24,7 @@ class CfgPatches
 			"DZ_Data",
 			"DZ_Characters",
 			"DZ_Characters_Tops",
+			"DZ_Characters_Pants",
 			"DZ_Characters_Vests",
 			"DZ_Gear_Containers",
 			"DZ_Characters_Headgear"
@@ -55,6 +57,7 @@ class CfgVehicles
 	class PlateCarrierVest;
 	class PlateCarrierPouches;
 	class CowboyHat_ColorBase;
+	class Skirt_ColorBase;
 
 	class MerkGod_JesusOnePieceRobe: WinterMilitaryCoat_ColorBase
 	{
@@ -301,6 +304,105 @@ class CfgVehicles
 			"MerkGodTunicTest\data\sombrero_merkgod_mexican_co.paa",
 			"MerkGodTunicTest\data\sombrero_merkgod_mexican_co.paa",
 			"MerkGodTunicTest\data\sombrero_merkgod_mexican_co.paa"
+		};
+	};
+
+	class MerkGod_Kilt: Skirt_ColorBase
+	{
+		scope = 2;
+		displayName = "MerkGod Highland Kilt";
+		descriptionShort = "Pleated Highland tartan kilt with leather belt and sporran. Pairs with the open-front Jesus robe.";
+		model = "MerkGodTunicTest\data\Skirt_Kilt.p3d";
+		inventorySlot[] =
+		{
+			"Legs"
+		};
+		itemSize[] = {4, 2};
+		itemsCargoSize[] = {4, 2};
+		weight = 650;
+		heatIsolation = 0.5;
+		hiddenSelections[] =
+		{
+			"camoGround",
+			"camoMale",
+			"camoFemale",
+			"personality"
+		};
+		hiddenSelectionsTextures[] =
+		{
+			"MerkGodTunicTest\data\kilt_co.paa",
+			"MerkGodTunicTest\data\kilt_co.paa",
+			"MerkGodTunicTest\data\kilt_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"MerkGodTunicTest\data\kilt.rvmat",
+			"MerkGodTunicTest\data\kilt.rvmat",
+			"MerkGodTunicTest\data\kilt.rvmat",
+			""
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 100;
+					healthLevels[] =
+					{
+						{
+							1.0,
+							{
+								"MerkGodTunicTest\data\kilt.rvmat"
+							}
+						},
+						{
+							0.7,
+							{
+								"MerkGodTunicTest\data\kilt.rvmat"
+							}
+						},
+						{
+							0.5,
+							{
+								"MerkGodTunicTest\data\kilt_damage.rvmat"
+							}
+						},
+						{
+							0.3,
+							{
+								"MerkGodTunicTest\data\kilt_damage.rvmat"
+							}
+						},
+						{
+							0.0,
+							{
+								"MerkGodTunicTest\data\kilt_destruct.rvmat"
+							}
+						}
+					};
+				};
+			};
+			class GlobalArmor
+			{
+				class Melee
+				{
+					class Health { damage = 0.9; };
+					class Blood { damage = 0.9; };
+					class Shock { damage = 0.9; };
+				};
+				class Infected
+				{
+					class Health { damage = 0.9; };
+					class Blood { damage = 0.9; };
+					class Shock { damage = 0.9; };
+				};
+			};
+		};
+		class ClothingTypes
+		{
+			male = "MerkGodTunicTest\data\Skirt_Kilt_M.p3d";
+			female = "MerkGodTunicTest\data\Skirt_Kilt_F.p3d";
 		};
 	};
 };
