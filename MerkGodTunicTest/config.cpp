@@ -69,6 +69,75 @@ class CfgVehicles
 			"MerkGodTunicTest\data\robe_onepiece_co.paa",
 			"MerkGodTunicTest\data\robe_onepiece_co.paa"
 		};
+		hiddenSelectionsMaterials[] =
+		{
+			"DZ\characters\tops\Data\WinterMilitaryCoat.rvmat",
+			"MerkGodTunicTest\data\robe_onepiece.rvmat",
+			"MerkGodTunicTest\data\robe_onepiece.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 170;
+					healthLevels[] =
+					{
+						{
+							1.0,
+							{
+								"DZ\characters\tops\Data\WinterMilitaryCoat.rvmat",
+								"MerkGodTunicTest\data\robe_onepiece.rvmat"
+							}
+						},
+						{
+							0.7,
+							{
+								"DZ\characters\tops\Data\WinterMilitaryCoat.rvmat",
+								"MerkGodTunicTest\data\robe_onepiece.rvmat"
+							}
+						},
+						{
+							0.5,
+							{
+								"DZ\characters\tops\Data\WinterMilitaryCoat_damage.rvmat",
+								"MerkGodTunicTest\data\robe_onepiece_damage.rvmat"
+							}
+						},
+						{
+							0.3,
+							{
+								"DZ\characters\tops\Data\WinterMilitaryCoat_damage.rvmat",
+								"MerkGodTunicTest\data\robe_onepiece_damage.rvmat"
+							}
+						},
+						{
+							0.0,
+							{
+								"DZ\characters\tops\Data\WinterMilitaryCoat_destruct.rvmat",
+								"MerkGodTunicTest\data\robe_onepiece_destruct.rvmat"
+							}
+						}
+					};
+				};
+			};
+			class GlobalArmor
+			{
+				class Melee
+				{
+					class Health { damage = 0.85; };
+					class Blood { damage = 0.8; };
+					class Shock { damage = 0.8; };
+				};
+				class Infected
+				{
+					class Health { damage = 0.85; };
+					class Blood { damage = 0.8; };
+					class Shock { damage = 0.8; };
+				};
+			};
+		};
 		class ClothingTypes
 		{
 			male = "MerkGodTunicTest\data\robe_onepiece_m.p3d";
@@ -89,6 +158,75 @@ class CfgVehicles
 			"MerkGodTunicTest\data\robe_onepiece_blood_co.paa",
 			"MerkGodTunicTest\data\robe_onepiece_blood_co.paa",
 			"MerkGodTunicTest\data\robe_onepiece_blood_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"DZ\characters\tops\Data\WinterMilitaryCoat.rvmat",
+			"MerkGodTunicTest\data\robe_onepiece.rvmat",
+			"MerkGodTunicTest\data\robe_onepiece.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 170;
+					healthLevels[] =
+					{
+						{
+							1.0,
+							{
+								"DZ\characters\tops\Data\WinterMilitaryCoat.rvmat",
+								"MerkGodTunicTest\data\robe_onepiece.rvmat"
+							}
+						},
+						{
+							0.7,
+							{
+								"DZ\characters\tops\Data\WinterMilitaryCoat.rvmat",
+								"MerkGodTunicTest\data\robe_onepiece.rvmat"
+							}
+						},
+						{
+							0.5,
+							{
+								"DZ\characters\tops\Data\WinterMilitaryCoat_damage.rvmat",
+								"MerkGodTunicTest\data\robe_onepiece_damage.rvmat"
+							}
+						},
+						{
+							0.3,
+							{
+								"DZ\characters\tops\Data\WinterMilitaryCoat_damage.rvmat",
+								"MerkGodTunicTest\data\robe_onepiece_damage.rvmat"
+							}
+						},
+						{
+							0.0,
+							{
+								"DZ\characters\tops\Data\WinterMilitaryCoat_destruct.rvmat",
+								"MerkGodTunicTest\data\robe_onepiece_destruct.rvmat"
+							}
+						}
+					};
+				};
+			};
+			class GlobalArmor
+			{
+				class Melee
+				{
+					class Health { damage = 0.85; };
+					class Blood { damage = 0.8; };
+					class Shock { damage = 0.8; };
+				};
+				class Infected
+				{
+					class Health { damage = 0.85; };
+					class Blood { damage = 0.8; };
+					class Shock { damage = 0.8; };
+				};
+			};
 		};
 		class ClothingTypes
 		{
