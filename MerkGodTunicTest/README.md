@@ -1,6 +1,6 @@
 # MerkGodTunicTest
 
-Active 9-item MerkGod custom DayZ clothing, footwear, and tactical gear pack — **LIVE on Steam Workshop [`3861587819`](https://steamcommunity.com/sharedfiles/filedetails/?id=3861587819)** (`v10`, `ManifestID 7818922660113386862`, signed with `Keybro.bikey`), with vanilla-only DayZ dependencies:
+Active 9-item MerkGod custom DayZ clothing, footwear, and tactical gear pack — **LIVE on Steam Workshop [`3861587819`](https://steamcommunity.com/sharedfiles/filedetails/?id=3861587819)** (`v11`, `ManifestID 4832958850036931572`, signed with `Keybro.bikey`), with vanilla-only DayZ dependencies:
 
 - **`MerkGod_JesusOnePieceRobe`** — clean woven cream linen one-piece Jesus robe with the Sacred Heart emblem, draped crimson wool cape, custom cloth `.rvmat` + damage states, and open lower front so a worn kilt shows cleanly.
 - **`MerkGod_JesusOnePieceRobeBlood`** — photoreal blood-stained one-piece Jesus robe (`blood-v2`).
@@ -28,7 +28,7 @@ Active 9-item MerkGod custom DayZ clothing, footwear, and tactical gear pack —
 
 No third-party addon dependencies are required (`DZ_Data`, `DZ_Characters`, `DZ_Characters_Tops`, `DZ_Characters_Pants`, `DZ_Characters_Shoes`, `DZ_Characters_Vests`, `DZ_Gear_Containers`, `DZ_Characters_Headgear` only).
 
-## Pack Contents (`v10`)
+## Pack Contents (`v11`)
 
 - 17 binarized ODOL v56 `.p3d` models (`6` robes, `2` sombreros, `3` kilts, `3` boots, `3` sandals)
 - 17 `.paa` textures + `texHeaders.bin` (`17` texture headers)
