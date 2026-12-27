@@ -13,7 +13,8 @@ class CfgPatches
 			"MerkGod_JesusOnePieceRobeBlood",
 			"MerkGod_PlateCarrierVest_Blood",
 			"MerkGod_PlateCarrierPouches_Blood",
-			"MerkGod_SombreroWide"
+			"MerkGod_SombreroWide",
+			"MerkGod_SombreroWide_Mexican"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
@@ -274,8 +275,8 @@ class CfgVehicles
 	class MerkGod_SombreroWide: CowboyHat_ColorBase
 	{
 		scope = 2;
-		displayName = "MerkGod Wide Sombrero";
-		descriptionShort = "Black embroidered sombrero with a wider brim than the vanilla cowboy hat.";
+		displayName = "MerkGod Charro Sombrero (Black)";
+		descriptionShort = "Black embroidered charro sombrero with a wider brim than the vanilla cowboy hat.";
 		model = "MerkGodTunicTest\data\Sombrero_g.p3d";
 		hiddenSelectionsTextures[] =
 		{
@@ -287,6 +288,19 @@ class CfgVehicles
 		{
 			male = "MerkGodTunicTest\data\Sombrero.p3d";
 			female = "MerkGodTunicTest\data\Sombrero.p3d";
+		};
+	};
+
+	class MerkGod_SombreroWide_Mexican: MerkGod_SombreroWide
+	{
+		scope = 2;
+		displayName = "MerkGod Mexican Sombrero (Straw)";
+		descriptionShort = "Golden woven straw Mexican sombrero with a wide brim and colorful embroidered trim.";
+		hiddenSelectionsTextures[] =
+		{
+			"MerkGodTunicTest\data\sombrero_merkgod_mexican_co.paa",
+			"MerkGodTunicTest\data\sombrero_merkgod_mexican_co.paa",
+			"MerkGodTunicTest\data\sombrero_merkgod_mexican_co.paa"
 		};
 	};
 };
