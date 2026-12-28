@@ -649,7 +649,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "NZ Warriors Home Rugby Jersey (#7)";
-		descriptionShort = "Match-worn midnight-navy athletic micro-mesh rugby league jersey with deep crimson, weathered white, and emerald V-chevron, double-needle raglan seams, jacquard taniko trim, embroidered fern shield crest, and heat-pressed back #7.";
+		descriptionShort = "Authentic midnight-navy rugby league jersey with crimson, white, and bottle-emerald V-chevron, clean athletic cuff trim, embroidered silver-fern shield crest, and back #7.";
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiClothing\data\tshirt_nzwarriors_home_g_co.paa",
@@ -686,7 +686,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "NZ Warriors Heritage Rugby Jersey (#1)";
-		descriptionShort = "Match-worn 1995-inspired jet-black athletic micro-mesh rugby league jersey with deep bottle-emerald, crimson, off-white, and antique-gold V-chevron and hoops, knitted rugby collar, jacquard taniko trim, embroidered crest, and heat-pressed back #1.";
+		descriptionShort = "Classic 1995 Auckland Warriors royal-blue and crisp off-white heritage rugby league jersey with bold emerald-green and crimson V-chevron and torso hoop, white collar, embroidered shield crest, and back #1.";
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiClothing\data\tshirt_nzwarriors_heritage_g_co.paa",
@@ -779,7 +779,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "NZ Warriors Heritage Rugby Shorts";
-		descriptionShort = "Classic jet-black heritage rugby league shorts with emerald, crimson, white, and gold side stripes, taniko hem trim, braided drawstrings, and thigh crest.";
+		descriptionShort = "Classic 1995 Auckland Warriors royal-blue athletic rugby league shorts with off-white, emerald-green, and crimson side stripes, braided drawstrings, and embroidered thigh crest.";
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiClothing\data\warriors_rugby_shorts_heritage_co.paa",
@@ -845,7 +845,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "NZ Warriors Heritage Rugby Boots & Socks";
-		descriptionShort = "Classic black leather cleated rugby boots with white and heritage-gold flashes paired with 1995-style black, emerald, crimson, white, and gold hooped knee-high socks.";
+		descriptionShort = "Full-grain black leather cleated rugby boots with off-white, royal-blue, and emerald side flashes paired with 1995 Auckland Warriors royal-blue, off-white, emerald, and crimson hooped knee-high socks.";
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiClothing\data\warriors_rugby_boots_heritage_co.paa",
