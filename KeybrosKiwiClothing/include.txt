@@ -1,4 +1,11 @@
-*.cpp
+﻿*.cpp
 $PBOPREFIX$
 *.paa
+*.p3d
+*.rvmat
+*.cfg
 data\*.paa
+data\*.p3d
+data\*.rvmat
+data\*.cfg
+data\model.cfg
