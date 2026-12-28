@@ -649,12 +649,36 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "NZ Warriors Home Rugby Jersey (#7)";
-		descriptionShort = "Midnight-navy breathable mesh rugby league jersey with bold crimson, white, and emerald V-chevron, taniko geometric cuff trim, shield fern crest, and back #7.";
+		descriptionShort = "Match-worn midnight-navy athletic micro-mesh rugby league jersey with deep crimson, weathered white, and emerald V-chevron, double-needle raglan seams, jacquard taniko trim, embroidered fern shield crest, and heat-pressed back #7.";
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiClothing\data\tshirt_nzwarriors_home_g_co.paa",
 			"KeybrosKiwiClothing\data\tshirt_nzwarriors_home_co.paa",
 			"KeybrosKiwiClothing\data\tshirt_nzwarriors_home_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"DZ\characters\tops\Data\tshirt_ground.rvmat",
+			"KeybrosKiwiClothing\data\warriors_jersey_home.rvmat",
+			"KeybrosKiwiClothing\data\warriors_jersey_home.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 50;
+					healthLevels[] =
+					{
+						{ 1.0, { "KeybrosKiwiClothing\data\warriors_jersey_home.rvmat", "DZ\characters\tops\Data\tshirt_ground.rvmat" } },
+						{ 0.7, { "KeybrosKiwiClothing\data\warriors_jersey_home.rvmat", "DZ\characters\tops\Data\tshirt_ground.rvmat" } },
+						{ 0.5, { "KeybrosKiwiClothing\data\warriors_jersey_home_damage.rvmat", "DZ\characters\tops\Data\tshirt_ground_damage.rvmat" } },
+						{ 0.3, { "KeybrosKiwiClothing\data\warriors_jersey_home_damage.rvmat", "DZ\characters\tops\Data\tshirt_ground_damage.rvmat" } },
+						{ 0.0, { "KeybrosKiwiClothing\data\warriors_jersey_home_destruct.rvmat", "DZ\characters\tops\Data\tshirt_ground_destruct.rvmat" } }
+					};
+				};
+			};
 		};
 	};
 
@@ -662,12 +686,36 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "NZ Warriors Heritage Rugby Jersey (#1)";
-		descriptionShort = "Classic 1995-inspired jet-black rugby league jersey with emerald, crimson, white, and gold V-chevron and hoops, white rugby collar, taniko trim, and back #1.";
+		descriptionShort = "Match-worn 1995-inspired jet-black athletic micro-mesh rugby league jersey with deep bottle-emerald, crimson, off-white, and antique-gold V-chevron and hoops, knitted rugby collar, jacquard taniko trim, embroidered crest, and heat-pressed back #1.";
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiClothing\data\tshirt_nzwarriors_heritage_g_co.paa",
 			"KeybrosKiwiClothing\data\tshirt_nzwarriors_heritage_co.paa",
 			"KeybrosKiwiClothing\data\tshirt_nzwarriors_heritage_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"DZ\characters\tops\Data\tshirt_ground.rvmat",
+			"KeybrosKiwiClothing\data\warriors_jersey_heritage.rvmat",
+			"KeybrosKiwiClothing\data\warriors_jersey_heritage.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 50;
+					healthLevels[] =
+					{
+						{ 1.0, { "KeybrosKiwiClothing\data\warriors_jersey_heritage.rvmat", "DZ\characters\tops\Data\tshirt_ground.rvmat" } },
+						{ 0.7, { "KeybrosKiwiClothing\data\warriors_jersey_heritage.rvmat", "DZ\characters\tops\Data\tshirt_ground.rvmat" } },
+						{ 0.5, { "KeybrosKiwiClothing\data\warriors_jersey_heritage_damage.rvmat", "DZ\characters\tops\Data\tshirt_ground_damage.rvmat" } },
+						{ 0.3, { "KeybrosKiwiClothing\data\warriors_jersey_heritage_damage.rvmat", "DZ\characters\tops\Data\tshirt_ground_damage.rvmat" } },
+						{ 0.0, { "KeybrosKiwiClothing\data\warriors_jersey_heritage_destruct.rvmat", "DZ\characters\tops\Data\tshirt_ground_destruct.rvmat" } }
+					};
+				};
+			};
 		};
 	};
 
