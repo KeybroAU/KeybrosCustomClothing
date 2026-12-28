@@ -1,8 +1,6 @@
 // KeybrosKiwiClothing. Packed .paa files live in data\.
 // Source print-layer PNGs stay in Project store media/clothing-layers/ (not packed).
-// Texture basenames match Harri's clothing PAA inventory; convert mich2001_kiwi.png → .paa before packing.
-// Kiwi terrain camo layers (bush/swamp/alpine/coastal/dusk/volcanic/tussock): convert UV-mapped
-// _co PNGs with ImageToPAA into the data\*.paa names referenced below before packing.
+// Texture basenames match Harri's clothing PAA inventory.
 
 class CfgPatches
 {
@@ -96,7 +94,6 @@ class CfgVehicles
 		scope = 2;
 		displayName = "KeybroGaming.com Shirt";
 		descriptionShort = "Checkout Keybrogaming.com";
-		itemsCargoSize[] = {8, 10};
 		heatIsolation = 0.7;
 		hiddenSelectionsTextures[] =
 		{
@@ -119,9 +116,10 @@ class CfgVehicles
 		};
 	};
 
+	// Kept at scope = 0 for persistence compatibility; active Zen tee is Tshirt_ZenBlack.
 	class Tshirt_black_ZEN: Tshirt_ColorBase
 	{
-		scope = 2;
+		scope = 0;
 		displayName = "Zen Black T-Shirt";
 		descriptionShort = "Zenarchist black tee.";
 		hiddenSelectionsTextures[] =
