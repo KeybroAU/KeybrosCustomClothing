@@ -41,6 +41,7 @@ Harri’s clothing PAA inventory skins live here under `data\` with the exact ba
 | `PlateCarrierVest_kiwicamo` | `PlateCarrierVest` | `ballisticvest_kiwicamo.paa` |
 | `BallisticHelmet_kiwi` | `BallisticHelmet_ColorBase` | `mich2001_kiwi.paa` (source also `mich2001_kiwi.png`) |
 | `TortillaBag_tortila_Kiwide` | `TortillaBag` | `tortila_Kiwide.paa` |
+| `Shoes_RedBandGumboots` | `Wellies_ColorBase` | `redband_gumboots_co.paa` plus `redband_gumboots_{g,m,f}.p3d` |
 
 ## Pack notes
 
@@ -48,6 +49,7 @@ Harri’s clothing PAA inventory skins live here under `data\` with the exact ba
 - `mich2001_kiwi` may only exist as `.png` in the inventory — convert to `mich2001_kiwi.paa` with ImageToPAA / TexView2 before packing. Config always references the `.paa`.
 - `tshirt_keybro_co` may appear as both `.paa` and `.png`; pack only the `.paa`.
 - **Kiwi terrain camo** (7 colourways × tee + hoodie): UV-map the Project store print layers under `media/clothing-layers/kiwi-camo/`, then ImageToPAA into the `*_co.paa` names above. Pants are not wired yet (no pants pattern in this pack). See `data/README.md` for the full PNG → PAA list.
+- **Red-band gumboots:** source PNGs are in `media/clothing-layers/footwear/`. Reconvert those with ImageToPAA before packing. Models are custom MLOD, not vanilla wellies, and still need AddonBuilder binarize plus an in-game wear test. Jandals are not in this pack.
 
 ## Pack
 

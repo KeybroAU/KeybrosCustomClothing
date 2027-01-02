@@ -54,7 +54,8 @@ class CfgPatches
 			"Pants_NZWarriors_RugbyShorts_Home",
 			"Pants_NZWarriors_RugbyShorts_Heritage",
 			"Shoes_NZWarriors_RugbyBoots_Home",
-			"Shoes_NZWarriors_RugbyBoots_Heritage"
+			"Shoes_NZWarriors_RugbyBoots_Heritage",
+			"Shoes_RedBandGumboots"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
@@ -86,6 +87,7 @@ class CfgVehicles
 	class BaseballCap_ColorBase;
 	class ShortJeans_ColorBase;
 	class AthleticShoes_ColorBase;
+	class Wellies_ColorBase;
 
 	// --- T-shirts ---
 
@@ -849,6 +851,62 @@ class CfgVehicles
 			"KeybrosKiwiClothing\data\warriors_rugby_boots_heritage_co.paa",
 			"KeybrosKiwiClothing\data\warriors_rugby_boots_heritage_co.paa",
 			"KeybrosKiwiClothing\data\warriors_rugby_boots_heritage_co.paa"
+		};
+	};
+
+	class Shoes_RedBandGumboots: Wellies_ColorBase
+	{
+		scope = 2;
+		displayName = "Red Band Gumboots";
+		descriptionShort = "Black rubber farm gumboots with a red cuff band and red sole. No brand marks.";
+		model = "KeybrosKiwiClothing\data\redband_gumboots_g.p3d";
+		inventorySlot[] =
+		{
+			"Feet"
+		};
+		itemSize[] = {4, 4};
+		weight = 700;
+		visibilityModifier = 0.85;
+		hiddenSelections[] =
+		{
+			"camoGround",
+			"camoMale",
+			"camoFemale"
+		};
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\redband_gumboots_co.paa",
+			"KeybrosKiwiClothing\data\redband_gumboots_co.paa",
+			"KeybrosKiwiClothing\data\redband_gumboots_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiClothing\data\redband_gumboots.rvmat",
+			"KeybrosKiwiClothing\data\redband_gumboots.rvmat",
+			"KeybrosKiwiClothing\data\redband_gumboots.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 100;
+					healthLevels[] =
+					{
+						{ 1.0, { "KeybrosKiwiClothing\data\redband_gumboots.rvmat" } },
+						{ 0.7, { "KeybrosKiwiClothing\data\redband_gumboots.rvmat" } },
+						{ 0.5, { "KeybrosKiwiClothing\data\redband_gumboots_damage.rvmat" } },
+						{ 0.3, { "KeybrosKiwiClothing\data\redband_gumboots_damage.rvmat" } },
+						{ 0.0, { "KeybrosKiwiClothing\data\redband_gumboots_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class ClothingTypes
+		{
+			male = "KeybrosKiwiClothing\data\redband_gumboots_m.p3d";
+			female = "KeybrosKiwiClothing\data\redband_gumboots_f.p3d";
 		};
 	};
 };
