@@ -8,7 +8,7 @@ PixelShaderID="Super";
 VertexShaderID="Super";
 class Stage1
 {
-	texture="KeybrosKiwiClothing\data\jandals_nohq.paa";
+	texture="KeybrosKiwiClothing\data\redband_gumboots_nohq.paa";
 	uvSource="tex";
 	class uvTransform
 	{
@@ -44,7 +44,7 @@ class Stage3
 };
 class Stage4
 {
-	texture="KeybrosKiwiClothing\data\jandals_as.paa";
+	texture="KeybrosKiwiClothing\data\redband_gumboots_as.paa";
 	uvSource="tex";
 	class uvTransform
 	{
@@ -56,7 +56,7 @@ class Stage4
 };
 class Stage5
 {
-	texture="KeybrosKiwiClothing\data\jandals_smdi.paa";
+	texture="KeybrosKiwiClothing\data\redband_gumboots_smdi.paa";
 	uvSource="tex";
 	class uvTransform
 	{

@@ -55,8 +55,7 @@ class CfgPatches
 			"Pants_NZWarriors_RugbyShorts_Heritage",
 			"Shoes_NZWarriors_RugbyBoots_Home",
 			"Shoes_NZWarriors_RugbyBoots_Heritage",
-			"Shoes_Jandals",
-			"Wellies_RedBand"
+			"Shoes_RedBandGumboots"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
@@ -88,7 +87,6 @@ class CfgVehicles
 	class BaseballCap_ColorBase;
 	class ShortJeans_ColorBase;
 	class AthleticShoes_ColorBase;
-	class Sneakers_ColorBase;
 	class Wellies_ColorBase;
 
 	// --- T-shirts ---
@@ -856,43 +854,36 @@ class CfgVehicles
 		};
 	};
 
-	class Shoes_Jandals: Sneakers_ColorBase
+	class Shoes_RedBandGumboots: Wellies_ColorBase
 	{
 		scope = 2;
-		displayName = "Jandals";
-		descriptionShort = "Black rubber thong jandals. Light, loud on concrete, no warmth.";
-		model = "KeybrosKiwiClothing\data\jandals_g.p3d";
+		displayName = "Red Band Gumboots";
+		descriptionShort = "Black rubber farm gumboots with a red cuff band and red sole. No brand marks.";
+		model = "KeybrosKiwiClothing\data\redband_gumboots_g.p3d";
 		inventorySlot[] =
 		{
 			"Feet"
 		};
-		itemSize[] = {3, 2};
-		weight = 280;
-		heatIsolation = 0.05;
-		varWetMax = 0.35;
-		durability = 0.25;
-		repairableWithKits[] = {5};
-		repairCosts[] = {20};
+		itemSize[] = {4, 4};
+		weight = 700;
+		visibilityModifier = 0.85;
 		hiddenSelections[] =
 		{
 			"camoGround",
 			"camoMale",
-			"camoFemale",
-			"personality"
+			"camoFemale"
 		};
 		hiddenSelectionsTextures[] =
 		{
-			"KeybrosKiwiClothing\data\jandals_co.paa",
-			"KeybrosKiwiClothing\data\jandals_co.paa",
-			"KeybrosKiwiClothing\data\jandals_co.paa",
-			""
+			"KeybrosKiwiClothing\data\redband_gumboots_co.paa",
+			"KeybrosKiwiClothing\data\redband_gumboots_co.paa",
+			"KeybrosKiwiClothing\data\redband_gumboots_co.paa"
 		};
 		hiddenSelectionsMaterials[] =
 		{
-			"KeybrosKiwiClothing\data\jandals.rvmat",
-			"KeybrosKiwiClothing\data\jandals.rvmat",
-			"KeybrosKiwiClothing\data\jandals.rvmat",
-			""
+			"KeybrosKiwiClothing\data\redband_gumboots.rvmat",
+			"KeybrosKiwiClothing\data\redband_gumboots.rvmat",
+			"KeybrosKiwiClothing\data\redband_gumboots.rvmat"
 		};
 		class DamageSystem
 		{
@@ -900,36 +891,22 @@ class CfgVehicles
 			{
 				class Health
 				{
-					hitpoints = 70;
+					hitpoints = 100;
 					healthLevels[] =
 					{
-						{ 1.0, { "KeybrosKiwiClothing\data\jandals.rvmat" } },
-						{ 0.7, { "KeybrosKiwiClothing\data\jandals.rvmat" } },
-						{ 0.5, { "KeybrosKiwiClothing\data\jandals_damage.rvmat" } },
-						{ 0.3, { "KeybrosKiwiClothing\data\jandals_damage.rvmat" } },
-						{ 0.0, { "KeybrosKiwiClothing\data\jandals_destruct.rvmat" } }
+						{ 1.0, { "KeybrosKiwiClothing\data\redband_gumboots.rvmat" } },
+						{ 0.7, { "KeybrosKiwiClothing\data\redband_gumboots.rvmat" } },
+						{ 0.5, { "KeybrosKiwiClothing\data\redband_gumboots_damage.rvmat" } },
+						{ 0.3, { "KeybrosKiwiClothing\data\redband_gumboots_damage.rvmat" } },
+						{ 0.0, { "KeybrosKiwiClothing\data\redband_gumboots_destruct.rvmat" } }
 					};
 				};
 			};
 		};
 		class ClothingTypes
 		{
-			male = "KeybrosKiwiClothing\data\jandals_m.p3d";
-			female = "KeybrosKiwiClothing\data\jandals_f.p3d";
-		};
-	};
-
-	class Wellies_RedBand: Wellies_ColorBase
-	{
-		scope = 2;
-		displayName = "Red Band Gumboots";
-		descriptionShort = "Black rubber farm gumboots with a red cuff band and red sole. No brand marks.";
-		visibilityModifier = 0.85;
-		hiddenSelectionsTextures[] =
-		{
-			"KeybrosKiwiClothing\data\wellies_redband_co.paa",
-			"KeybrosKiwiClothing\data\wellies_redband_co.paa",
-			"KeybrosKiwiClothing\data\wellies_redband_co.paa"
+			male = "KeybrosKiwiClothing\data\redband_gumboots_m.p3d";
+			female = "KeybrosKiwiClothing\data\redband_gumboots_f.p3d";
 		};
 	};
 };
